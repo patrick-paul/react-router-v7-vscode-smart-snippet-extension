@@ -1,0 +1,6 @@
+out
+dist
+snippets
+node_modules
+.vscode-test/
+*.vsix

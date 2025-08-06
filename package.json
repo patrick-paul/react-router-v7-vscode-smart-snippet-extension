@@ -1,0 +1,76 @@
+{
+  "name": "rr7-smart-snippets",
+  "displayName": "React Router v7 Smart Snippets",
+  "description": "Code snippets for React Router v7 development [loader/action / component snippets]",
+  "version": "0.0.1",
+  "engines": {
+    "vscode": "^1.102.0"
+  },
+  "categories": [
+    "Snippets"
+  ],
+  "activationEvents": [
+    "onLanguage:typescript",
+    "onLanguage:typescriptreact",
+    "onLanguage:javascript",
+    "onLanguage:javascriptreact"
+  ],
+  "keywords": [
+    "react",
+    "react-router",
+    "typescript",
+    "javascript",
+    "react router",
+    "react router V7",
+    "v7",
+    "remix",
+    "remix v3",
+    "snippet",
+    "snippets"
+  ],
+  "contributes": {
+    "commands": [
+      {
+        "command": "rr7-snippets.insertSmartSnippet",
+        "title": "RR7: Insert Smart Snippet"
+      }
+    ]
+  },
+  "main": "./dist/extension.js",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/patrick-paul/react-router-v7-vscode-smart-snippet-extension.git"
+  },
+  "author": "Patrick Paul",
+  "license": "MIT",
+  "publisher": "patrick-paul",
+  "pricing": "Free",
+  "icon": "assets/rr7-logo.png",
+  "scripts": {
+    "vscode:prepublish": "npm run package",
+    "compile": "npm run check-types && npm run lint && node esbuild.js",
+    "watch": "npm-run-all -p watch:*",
+    "watch:esbuild": "node esbuild.js --watch",
+    "watch:tsc": "tsc --noEmit --watch --project tsconfig.json",
+    "package": "npm run check-types && npm run lint && node esbuild.js --production",
+    "compile-tests": "tsc -p . --outDir out",
+    "watch-tests": "tsc -p . -w --outDir out",
+    "pretest": "npm run compile-tests && npm run compile && npm run lint",
+    "check-types": "tsc --noEmit",
+    "lint": "eslint src",
+    "test": "vscode-test"
+  },
+  "devDependencies": {
+    "@types/vscode": "^1.102.0",
+    "@types/mocha": "^10.0.10",
+    "@types/node": "20.x",
+    "@typescript-eslint/eslint-plugin": "^8.31.1",
+    "@typescript-eslint/parser": "^8.31.1",
+    "eslint": "^9.25.1",
+    "esbuild": "^0.25.3",
+    "npm-run-all": "^4.1.5",
+    "typescript": "^5.8.3",
+    "@vscode/test-cli": "^0.0.11",
+    "@vscode/test-electron": "^2.5.2"
+  }
+}
